@@ -1,0 +1,9 @@
+Artificial Intelligence is a branch of computer science.
+
+Machine Learning is a part of Artificial Intelligence.
+
+Python is widely used in Artificial Intelligence and Data Science.
+
+Deep Learning uses neural networks.
+
+RAG stands for Retrieval-Augmented Generation.
